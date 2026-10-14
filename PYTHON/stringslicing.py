@@ -1,3 +1,4 @@
+
 fruit = "mango , banana"
 print(fruit)
 len1 = len(fruit)

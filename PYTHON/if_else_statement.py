@@ -5,7 +5,6 @@ if(a > 18 ):
 else:
     print("your age is not eligibil ")
 
-
 # example - 1 --
 
 num = 18 
