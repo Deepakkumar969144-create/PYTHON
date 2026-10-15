@@ -16,8 +16,10 @@ print(name[1])
 # stringke sabhi charecter ke liye for loop laga sakte hai 
 # for loop - 
 
+
 for character in name:
     print(character)
+
 
 print("yes")
 name = "harry"

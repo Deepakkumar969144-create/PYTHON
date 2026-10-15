@@ -12,7 +12,6 @@ questions = [
     ]
 
 score = 0
-
 for i , q in enumerate(questions, start = 1):
     print("\nquestion" , i)
     print(q["question"])

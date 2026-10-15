@@ -9,6 +9,7 @@ print(fruit[0:-2])
 print(fruit[0:len(fruit)-3])
 print(fruit[-3:-1])
 
+
 #string methods ( change ) -  
 
 a = "!!!harry !! harry "
