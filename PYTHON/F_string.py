@@ -2,7 +2,7 @@
 # f- string replace in variable with value
 
 
-    # Example 1
+         # Example 1
 letter = "hey my name {} and i am from {}"
 country = "India "
 name = "D.K."
