@@ -1,7 +1,5 @@
 
-
 import java.util.Scanner;
-
 public class hello {
     static void main() {
         Scanner sc  = new Scanner(System.in);
@@ -11,5 +9,5 @@ public class hello {
         System.out.println("area is : ");
         System.out.println(a );
 
-    }
+}
 }
